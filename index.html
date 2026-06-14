@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurelia</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link
+      rel="shortcut icon"
+      href="https://dtbtob4osa700.cloudfront.net/BrandsImages/14012020081721905_brlo.png"
+      type="image/x-icon"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      a {
+        text-decoration: none;
+        color: #7B2525;
+      }
+
+      .carousel-item img {
+        width: 100%;
+        height: 750px;
+        object-fit: cover;
+      }
+
+      body {
+        background-color: rgb(244, 231, 225);
+      }
+      
+    </style>
+  </head>
+
+  <body>
+<marquee style="color:#EEE0CC; background-color: #7B2525;" behavior="scroll" direction="left">
+  Welcome to AURELIA • Timeless Elegance • New Collection Launch
+</marquee>
+    <nav class="bg-[#EEE0CC] px-8 py-4 flex items-center justify-between">
+
+      <div>
+        <img src="images/1.png" class="w-20 h-20 rounded-full bg-black">
+      </div>
+
+      <div class="flex flex-col items-center">
+
+        <h1 class="text-5xl text-[#7B2525] tracking-[0.25em] mb-4"
+          style="font-family:'Cinzel', serif;">
+          AURELIA
+        </h1>
+
+        <ul class="flex gap-6 text-sm uppercase tracking-wider text-[#7B2525]">
+          <li><a href="#" class="text-decoration-none hover:text-[#BA6A4C]">Sarees</a></li>
+          <li><a href="#" class="text-decoration-none hover:text-[#BA6A4C]">Women's Wear</a></li>
+          <li><a href="#" class="text-decoration-none hover:text-[#BA6A4C]">Aurelia Lite</a></li>
+          <li><a href="#" class="text-decoration-none hover:text-[#BA6A4C]">Aurelia Brides</a></li>
+          <li><a href="#" class="text-decoration-none hover:text-[#BA6A4C]">Collections</a></li>
+          <li><a href="#" class="text-decoration-none hover:text-[#BA6A4C]">One Of A Kind</a></li>
+          <li><a href="#" class="text-decoration-none hover:text-[#BA6A4C]">About Us</a></li>
+          <li><a href="#" class="text-decoration-none hover:text-[#BA6A4C]">Stores</a></li>
+        </ul>
+
+      </div>
+
+      <div class="flex gap-6 text-xl">
+        <a href="#" class="inline-block text-[#7B2525] hover:text-[#BA6A4C] hover:scale-125 transition duration-300">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </a>
+
+        <a href="#" class="inline-block text-[#7B2525] hover:text-[#BA6A4C] hover:scale-125 transition duration-300">
+          <i class="fa-regular fa-user"></i>
+        </a>
+
+        <a href="#" class="inline-block text-[#7B2525] hover:text-[#BA6A4C] hover:scale-125 transition duration-300">
+          <i class="fa-solid fa-truck-fast"></i>
+        </a>
+
+        <a href="#" class="inline-block text-[#7B2525] hover:text-[#BA6A4C] hover:scale-125 transition duration-300">
+          <i class="fa-solid fa-cart-shopping"></i>
+        </a>
+      </div>
+
+    </nav>
+
+    <section class="h-screen flex items-center justify-center bg-[url('https://i.pinimg.com/1200x/1e/9d/a7/1e9da7e190b3fcc9ccb882b796de1ba3.jpg')] bg-cover bg-center">
+      <div class="text-center bg-black/30 p-10 rounded-xl">
+        <h1 class="text-5xl text-white tracking-[0.2em] font-serif">AURELIA</h1>
+        <p class="text-lg text-white mt-4">Timeless Elegance • Modern Grace</p>
+        <a class="mt-6 px-6 inline-block py-3 bg-[#607456] text-white rounded hover:bg-[#7B2525] transition" href="explore.html">Explore Collection</a>
+      </div>
+    </section>
+
+    <!-- FIXED CAROUSEL STRUCTURE ONLY -->
+    <div id="carouselExampleCaptions" class="carousel slide my-5">
+
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3" aria-label="Slide 4"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="4" aria-label="Slide 5"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="5" aria-label="Slide 6"></button>
+      </div>
+
+      <div class="carousel-inner rounded-3xl">
+
+        <div class="carousel-item active">
+          <img src="images/2.jpg" class="d-block w-100" alt="...">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Silk & Heritage</h5>
+            <p>Inspired by India's rich textile legacy.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="images/3.jpg" class="d-block w-100" alt="...">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Aurelia Signature Collection</h5>
+            <p>Designed for women who embrace elegance.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="images/4.jpg" class="d-block w-100" alt="...">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Bridal Couture</h5>
+            <p>Crafted for unforgettable wedding moments.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="images/5.jpg" class="d-block w-100" alt="...">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Royal Lehengas</h5>
+            <p>Celebrate every occasion in style.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="images/6.jpg" class="d-block w-100" alt="...">
+          <div class="carousel-caption d-none d-md-block"></div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="images/7.jpg" class="d-block w-100" alt="...">
+          <div class="carousel-caption d-none d-md-block"></div>
+        </div>
+
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+
+    </div>
+
+    <h1 class="text-center text-[#7B2525] text-5xl my-10" style="font-family: 'Playfair Display', serif;">
+      Product Categories
+    </h1>
+
+    <div class=" my-5 flex justify-center gap-6 flex-wrap">
+
+      <div class="flex flex-col items-center">
+        <img class="h-72 w-52 object-cover transition-transform duration-300 rounded-3xl hover:scale-105" src="https://i.pinimg.com/736x/1d/10/e9/1d10e91f6bb43b54f203b938df4eb734.jpg" alt="SAREES">
+        <h2 class="text-[#7B2525] mt-2 text-lg text-center" style="font-family: 'Playfair Display', serif;">SAREES</h2>
+      </div>
+
+      <div class="flex flex-col items-center">
+        <img class="h-72 w-52 object-cover transition-transform duration-300 rounded-3xl hover:scale-105" src="https://i.pinimg.com/736x/d6/50/b5/d650b5cb64a8a540ad02878910d3ee9b.jpg" alt="KURTIS">
+        <h2 class="text-[#7B2525] mt-2 text-lg text-center" style="font-family: 'Playfair Display', serif;">KURTIS</h2>
+      </div>
+
+      <div class="flex flex-col items-center">
+        <img class="h-72 w-52 object-cover transition-transform duration-300 rounded-3xl hover:scale-105" src="https://i.pinimg.com/736x/b2/7e/75/b27e7514982db2e65b3c001204ae376f.jpg" alt="KURTAS">
+        <h2 class="text-[#7B2525] mt-2 text-lg text-center" style="font-family: 'Playfair Display', serif;">KURTAS</h2>
+      </div>
+
+      <div class="flex flex-col items-center">
+        <img class="h-72 w-52 object-cover transition-transform duration-300 rounded-3xl hover:scale-105" src="https://i.pinimg.com/736x/bf/ca/5a/bfca5aff6ccb77dae116a65d383ed21d.jpg" alt="KANJEEVARAM">
+        <h2 class="text-[#7B2525] mt-2  text-lg text-center" style="font-family: 'Playfair Display', serif;">KANJEEVARAM</h2>
+      </div>
+
+      <div class="flex flex-col items-center">
+        <img class="h-72 w-52 object-cover transition-transform duration-300 rounded-3xl hover:scale-105" src="https://i.pinimg.com/736x/f0/87/c5/f087c57d6d77b1e4d3c531fc46180151.jpg" alt="AURELIA LITE">
+        <h2 class="text-[#7B2525] mt-2 text-lg text-center" style="font-family: 'Playfair Display', serif;">AURELIA LITE</h2>
+      </div>
+
+    </div>
+    <div class="mb-4 text-center text-[#7B2525] text-3xl " style="font-family: 'Playfair Display', serif;">
+    <h3 class="text-5xl my-1" >Contact Us</h3>
+    <h2 >Email ID:aurelia@gmail.com </h2>
+     <h2>  Phone Number:9567207921</h2>
+     <h2>Based in Kerala, India</h2>
+    </div>
+    <div class="h-13 bg-[#7B2525]">
+      <h5 class="text-white text-center p-2">Thanks for visiting! We’re glad you’re here.</h5>
+    </div>
+  </body>
+</html>
